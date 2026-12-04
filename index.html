@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SinggahLokal — Panduan Wisata Lokal Nusantara</title>
+
+  <!-- Font Pairing Editorial: Fraunces (Display Heading) + Plus Jakarta Sans (Body & UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Garis Indikator Scroll -->
+  <div id="scroll-progress" class="scroll-progress"></div>
+
+  <!-- =========================================================
+       HERO SECTION IMERSIF DENGAN KEN BURNS & CURVED NOTCH
+  ========================================================= -->
+  <section class="hero-wrapper">
+    <div class="hero-banner">
+      <div class="hero-bg-motion"></div>
+      <div class="hero-overlay-gradient"></div>
+
+      <!-- Top Notch Navigation -->
+      <header class="hero-header">
+        <a href="#" class="brand">
+          <span class="brand-dot"></span>
+          <span>Singgah<strong>Lokal</strong></span>
+        </a>
+
+        <nav class="top-notch-nav" aria-label="Navigasi Utama">
+          <a href="#destinasi">Destinasi</a>
+          <a href="#keunggulan">Panduan</a>
+          <a href="#populer">Populer</a>
+          <a href="#tips">Tips Lokal</a>
+        </nav>
+
+        <a href="#destinasi" class="btn-ghost-pill">Jelajah Sekarang</a>
+      </header>
+
+      <!-- Hero Content -->
+      <div class="hero-inner container">
+        <div class="hero-headline">
+          <span class="hero-eyebrow">15 Destinasi Kurasi Warga Setempat</span>
+          <h1>Jelajahi sudut terbaik<br /><span>wisata lokal nusantara</span></h1>
+        </div>
+
+        <!-- Floating Glass Filter & Search Bar -->
+        <div class="hero-glass-bar">
+          <div class="glass-input-group">
+            <span>&#128269;</span>
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Cari destinasi atau kota (mis. Toba, Medan, Bromo, Jogja)..."
+              aria-label="Cari destinasi wisata"
+            />
+          </div>
+
+          <div class="glass-divider"></div>
+
+          <div class="glass-select-group">
+            <span>&#128205;</span>
+            <select id="hero-category-select" aria-label="Pilih kategori wisata">
+              <option value="semua">Semua Kategori (15)</option>
+              <option value="alam">Wisata Alam (5)</option>
+              <option value="budaya">Budaya &amp; Sejarah (5)</option>
+              <option value="kuliner">Kuliner Lokal (5)</option>
+            </select>
+          </div>
+
+          <button id="hero-search-btn" class="btn-accent">Temukan</button>
+        </div>
+
+        <!-- Bottom Right Editorial Caption -->
+        <div class="hero-bottom-caption">
+          <div class="caption-line"></div>
+          <div>
+            <strong>Kurasi destinasi autentik langsung dari warga setempat.</strong>
+            <p>Mulai dari bentang alam tersembunyi hingga kuliner legendaris.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Curved Notch Divider -->
+      <div class="bottom-notch">
+        <span class="notch-dot"></span>
+        <span class="notch-dot active"></span>
+        <span class="notch-dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       KATALOG DESTINASI & FILTER KATEGORI INTERAKTIF
+  ========================================================= -->
+  <main id="destinasi" class="section-light">
+    <div class="container">
+      <div class="section-top-centered reveal">
+        <h2>Destinasi wisata <span>di sekitar kita</span></h2>
+        <p id="result-status" class="result-status">Menampilkan 15 destinasi pilihan</p>
+
+        <!-- Tombol Filter Kategori Interaktif -->
+        <div class="filter-pills" role="group" aria-label="Filter kategori destinasi">
+          <button class="filter-btn active" data-filter="semua">Semua (15)</button>
+          <button class="filter-btn" data-filter="alam">Alam (5)</button>
+          <button class="filter-btn" data-filter="budaya">Budaya (5)</button>
+          <button class="filter-btn" data-filter="kuliner">Kuliner (5)</button>
+        </div>
+      </div>
+
+      <!-- Grid Kartu Foto Vertikal -->
+      <div id="destination-grid" class="cards-grid"></div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       PITA KEUNGGULAN 3 KOLOM (30% IDENTITAS TOSKA GELAP)
+  ========================================================= -->
+  <section id="keunggulan" class="teal-band reveal">
+    <div class="container band-grid">
+      <div class="band-item">
+        <div class="band-icon">&#129517;</div>
+        <h3>Kurasi Warga Lokal</h3>
+        <p>Setiap destinasi dipilih berdasarkan pengalaman langsung warga setempat, bukan sekadar brosur wisata.</p>
+      </div>
+      <div class="band-item">
+        <div class="band-icon">&#9881;</div>
+        <h3>Filter Sesuai Minat</h3>
+        <p>Pisahkan rekomendasi wisata alam, warisan budaya, maupun kuliner khas hanya dengan satu klik.</p>
+      </div>
+      <div class="band-item">
+        <div class="band-icon">&#128204;</div>
+        <h3>Info Praktis &amp; Akurat</h3>
+        <p>Dilengkapi lokasi jelas, jam kunjungan terbaik, serta kisaran biaya agar rencana perjalanan lebih matang.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       BENTO GRID DESTINASI POPULER & TIPS LOKAL
+  ========================================================= -->
+  <section id="populer" class="section-light">
+    <div class="container">
+      <div class="editorial-split reveal">
+        <div>
+          <h2>Sorotan <span>destinasi unggulan</span></h2>
+          <p>
+            Bingung menentukan titik awal perjalanan akhir pekan ini? Pilih salah satu kawasan favorit di bawah untuk langsung memfilter panduan wisatanya.
+          </p>
+        </div>
+        <span class="editorial-year">2026</span>
+      </div>
+
+      <!-- Bento Grid Asimetris -->
+      <div class="bento-grid reveal">
+        <button class="bento-card bento-wide" data-quick-filter="alam">
+          <img src="https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=900&q=80" alt="Wisata Alam Danau Toba" />
+          <div class="bento-overlay">
+            <span>5 Destinasi Alam</span>
+            <h3>Danau Toba &amp; Bromo</h3>
+          </div>
+        </button>
+
+        <button class="bento-card bento-tall" data-quick-filter="budaya">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Wisata Budaya Penglipuran" />
+          <div class="bento-overlay">
+            <span>5 Destinasi Budaya</span>
+            <h3>Desa Adat &amp; Istana</h3>
+          </div>
+        </button>
+
+        <button class="bento-card" data-quick-filter="kuliner">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Wisata Kuliner Kesawan" />
+          <div class="bento-overlay">
+            <span>5 Destinasi Kuliner</span>
+            <h3>Kesawan Medan</h3>
+          </div>
+        </button>
+
+        <button class="bento-card" data-quick-filter="kuliner">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" alt="Kuliner Yogyakarta" />
+          <div class="bento-overlay">
+            <span>Kuliner Klasik</span>
+            <h3>Wijilan Jogja</h3>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER DENGAN TOP CURVED NOTCH
+  ========================================================= -->
+  <footer id="tips" class="site-footer">
+    <div class="footer-top-notch"></div>
+    <div class="container footer-main">
+      <div class="footer-cta-row">
+        <div class="brand footer-brand">
+          <span class="brand-dot"></span>
+          <span>Singgah<strong>Lokal</strong></span>
+        </div>
+        <div class="footer-cta-action">
+          <span>Siap merencanakan perjalanan lokalmu?</span>
+          <a href="#destinasi" class="btn-accent">Mulai Jelajah</a>
+        </div>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <h4>Tips Singkat Warga Lokal</h4>
+          <p class="footer-note">
+            Datanglah lebih pagi untuk destinasi alam dan budaya agar terhindar dari keramaian, serta siapkan uang tunai pecahan kecil untuk kuliner kaki lima.
+          </p>
+        </div>
+        <div>
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="#destinasi" data-footer-filter="alam">Wisata Alam (5)</a></li>
+            <li><a href="#destinasi" data-footer-filter="budaya">Budaya &amp; Sejarah (5)</a></li>
+            <li><a href="#destinasi" data-footer-filter="kuliner">Kuliner Legendaris (5)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#destinasi">Daftar Destinasi</a></li>
+            <li><a href="#keunggulan">Tentang Panduan</a></li>
+            <li><a href="#populer">Destinasi Unggulan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SinggahLokal — Panduan Wisata Lokal Indonesia</span>
+        <span>15 Destinasi Kurasi dalam Satu File HTML, CSS &amp; JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL DETAIL PANDUAN DESTINASI
+  ========================================================= -->
+  <div id="detail-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Tutup panduan">&times;</button>
+      <img id="modal-img" src="" alt="" class="modal-cover" />
+      <div class="modal-content">
+        <span id="modal-badge" class="card-pill">Kategori</span>
+        <h3 id="modal-title">Nama Destinasi</h3>
+        <p id="modal-location" class="modal-loc">Lokasi</p>
+        <p id="modal-desc" class="modal-text">Deskripsi destinasi</p>
+        <div class="modal-info-grid">
+          <div>
+            <small>Jam Kunjungan</small>
+            <strong id="modal-hours">-</strong>
+          </div>
+          <div>
+            <small>Estimasi Biaya</small>
+            <strong id="modal-cost">-</strong>
+          </div>
+        </div>
+        <button id="modal-done" class="btn-accent full-btn">Tutup Panduan</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
